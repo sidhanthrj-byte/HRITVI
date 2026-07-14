@@ -33,6 +33,18 @@ After ten years of use, opening HRITVI should feel like opening a beautifully or
 | [04 — UI & UX Specification](docs/04-ui-ux-specification.md) | Design principles, visual language, screens, motion, sound, accessibility |
 | [05 — AI Personality & Voice](docs/05-ai-personality.md) | How the companion speaks, notices, and earns trust |
 
+## The App
+
+The working implementation lives in [`/app`](app/) — a Next.js application where the documents above are the operating logic, not shelf material: the design philosophy and AI voice become the companion's system prompt, the five engines become live state updated by every conversation and check-in, and the Mind Atlas becomes the navigation.
+
+```bash
+cd app && npm install
+cp .env.example .env.local   # add your ANTHROPIC_API_KEY
+npm run dev
+```
+
+See [app/README.md](app/README.md) for the spec-to-code map.
+
 ## Reading Order
 
 Start with the design philosophy. Everything else is subordinate to it.
